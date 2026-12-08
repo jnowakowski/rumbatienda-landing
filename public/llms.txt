@@ -1,0 +1,22 @@
+# Rumba Experience (rumbaexperience.co)
+
+> Colombian salsa and Latin dance culture ecosystem founded by Oscar Julian Villa and Janusz Nowakowski, connecting dancers with live weekly events across Colombia, curated Feria de Cali immersion travel, and Colombian salsa apparel.
+
+## Key Facts
+- Primary brand hub: https://rumbaexperience.co/
+- Core cities covered by the Colombia events guide: Medellin, Bogota, Cali, Cartagena, Santa Marta, and Palomino.
+- Languages: English default on the brand hub, with German, Spanish, and French available via the language switcher.
+- Contact: WhatsApp +57 311 761 3548, email ojvillac@gmail.com, Instagram @rumbaexperience.
+
+## Canonical Surfaces
+- [Rumba Experience Brand Hub](https://rumbaexperience.co/): Overview of the ecosystem connecting Colombia events, Feria de Cali immersion, and the salsa shop.
+- [Rumba Colombia Events Guide](https://rumba.rumbaexperience.co/): Weekly curated guide to salsa, bachata, and Latin dance socials and classes in Medellin, Bogota, Cali, Cartagena, Santa Marta, and Palomino.
+- [Rumba Tienda Colombia Shop](https://tienda.rumbaexperience.co/): Colombian salsa apparel and cultural merch.
+- [Feria de Cali 2026 Salsa Trip & Schedule Guide](https://cali2026.rumbatienda.com/): Hosted 8-night Feria de Cali 2026 immersion (December 24, 2026 to January 1, 2027) and sourced official Feria 2026 schedule tracker.
+- [Tumbao Swiss Dance Map](https://tumbao.ch/): Sister platform mapping salsa, bachata, and kizomba events across Switzerland.
+
+## Machine-Readable Endpoints
+- [XML Sitemap](https://rumbaexperience.co/sitemap.xml)
+- [Rumba Events Sitemap](https://rumba.rumbaexperience.co/sitemap.xml)
+- [Shop Sitemap](https://tienda.rumbaexperience.co/sitemap.xml)
+- [Cali 2026 Sitemap](https://cali2026.rumbatienda.com/sitemap.xml)

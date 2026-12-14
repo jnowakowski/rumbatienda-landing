@@ -15,8 +15,8 @@ This repo is **one of four** for the Rumba Corp site:
 |-----------------------|----------------------------------|--------------------------------|
 | `rumbatienda-landing` (this) | `rumbaexperience.co`      | Static HTML on Cloudflare Pages |
 | `cali2026`            | `cali2026.rumbatienda.com`       | Static HTML on Cloudflare Pages |
-| `rumba-site`          | `rumba.rumbaexperience.co`         | Astro on Cloudflare Workers      |
-| `rumbatienda` (shop)  | `tienda.rumbatienda.com`         | Next.js 16 on Vercel            |
+| `rumba-site`          | `rumba.rumbaexperience.co`       | Astro on Cloudflare Workers      |
+| `rumbatienda` (shop)  | `tienda.rumbaexperience.co`      | Next.js 16 on Vercel            |
 
 The two static landings (apex + cali2026) share the same brand exploration
 in `rumba-brand-directions/` and should move together. The shop is a
@@ -100,7 +100,13 @@ history and reference material, not an automatic next action.
   recorded GA4, GSC, and funnel evidence, never because a new agent prefers a
   different language.
   Read `docs/seo-workflow.md` before changing language URLs.
-- Site edits live in `public/index.html`. No build step, no framework.
+- Site edits live in `public/index.html`. After editing `public/index.html` or `public/llms.txt`, regenerate `public/llms-full.txt` with `node scripts/generate-agent-markdown.mjs`.
+- **Cloud / Remote Agent Quickstart (Zero Secrets):** No npm install or secrets required. Before opening a PR, run:
+  ```bash
+  node scripts/generate-agent-markdown.mjs --check
+  node --test scripts/agent-markdown.test.mjs scripts/switch-domain.test.mjs
+  ```
+  Push a branch and open a PR; GitHub Actions verifies both commands and deploys a live Cloudflare Pages Preview URL automatically. Never push directly to `main`, never self-merge, and never request Cloudflare or 1Password tokens.
 - Shop deploys are a separate Vercel exception. Do not request Vercel team
   access. Read `jnowakowski/rumbatienda` `AGENTS.md` before shop deploy work.
 

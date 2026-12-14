@@ -1,0 +1,79 @@
+# Rumba Experience (rumbaexperience.co) | Full Markdown Dossier
+
+> Rumba is a dance house from Medellín: events, trips and objects for people who follow the music.
+
+- Canonical URL: https://rumbaexperience.co/
+- Primary overview: https://rumbaexperience.co/llms.txt
+- Supported UI languages: English (default), Spanish (`?lang=es`), German (`?lang=de`), French (`?lang=fr`)
+
+## Hero & Positioning
+- Eyebrow: From Medellín · Colombia
+- Headline: Street dance Rumba.
+- Intro: A home for those who live for dance: the night you are looking for, the trip you will remember and the things you carry with you.
+- Themes: Medellín by night | Salsa without a map | Feria de Cali | Made to dance
+
+## Three Ways Into Rumba
+One energy, three doors. Start with the city, the trip or what you want to wear tonight.
+
+### 1. The cities are humming. (Weekly Colombia Events Guide)
+- Status: Active
+- Description: Discover where to dance salsa, bachata and more across Colombia. A local guide, carefully curated.
+- URL: https://rumba.rumbaexperience.co/
+
+### 2. Eight days in Cali. (Feria de Cali 2026 Immersion)
+- Status: Cali
+- Description: A salsa immersion with the Feria, Cali-style classes, curated nights, local food and New Year’s Eve in San Antonio.
+- Trip overview: https://cali2026.rumbatienda.com/
+- Official Feria de Cali 2026 schedule tracker: https://cali2026.rumbatienda.com/program/
+
+### 3. Wear the movement. (Rumba Tienda Colombia Shop)
+- Status: Online
+- Description: Pieces designed in Medellín to carry dance culture with you wherever you go.
+- URL: https://tienda.rumbaexperience.co/
+
+## Manifesto & Colombian Dance Scene
+> You do not find the dance. You follow it.
+
+Rumba was born from messages between friends, dance floors and the desire to share what makes Medellín special. The rest is still growing, with music and care.
+
+Following the dance across Colombia: Medellín, Cali, Cartagena and Santa Marta.
+- Featured places: Medellín / Comuna 13 | Cali / Downtown | Cartagena / Color | Santa Marta / Sea | Cali / Salsa
+
+## Multilingual Taglines
+- Spanish: Rumba es una casa de baile desde Medellín: eventos, viajes y objetos para quienes siguen la música.
+- German: Rumba ist ein Tanzhaus aus Medellín: Events, Reisen und Dinge für Menschen, die der Musik folgen.
+- French: Rumba est une maison de danse de Medellín: événements, voyages et objets pour celles et ceux qui suivent la musique.
+
+## Canonical Ecosystem
+- Brand Hub: https://rumbaexperience.co/
+- Colombia Weekly Dance Guide: https://rumba.rumbaexperience.co/
+- Feria de Cali 2026 Trip & Schedule: https://cali2026.rumbatienda.com/
+- Colombian Salsa Apparel Shop: https://tienda.rumbaexperience.co/
+- Swiss Sister Platform (Tumbao): https://tumbao.ch/
+- Swiss Salsa Shop (Tumbao Lade): https://lade.tumbao.ch/
+
+## Curated Summary (/llms.txt)
+
+## Rumba Experience (rumbaexperience.co)
+
+> Colombian salsa and Latin dance culture ecosystem founded by Oscar Julian Villa and Janusz Nowakowski, connecting dancers with live weekly events across Colombia, curated Feria de Cali immersion travel, and Colombian salsa apparel.
+
+### Key Facts
+- Primary brand hub: https://rumbaexperience.co/
+- Core cities covered by the Colombia events guide: Medellin, Bogota, Cali, Cartagena, Santa Marta, and Palomino.
+- Languages: English default on the brand hub, with German, Spanish, and French available via the language switcher.
+- Contact: WhatsApp +57 311 761 3548, email ojvillac@gmail.com, Instagram @rumbaexperience.
+
+### Canonical Surfaces
+- [Rumba Experience Brand Hub](https://rumbaexperience.co/): Overview of the ecosystem connecting Colombia events, Feria de Cali immersion, and the salsa shop.
+- [Rumba Colombia Events Guide](https://rumba.rumbaexperience.co/): Weekly curated guide to salsa, bachata, and Latin dance socials and classes in Medellin, Bogota, Cali, Cartagena, Santa Marta, and Palomino.
+- [Rumba Tienda Colombia Shop](https://tienda.rumbaexperience.co/): Colombian salsa apparel and cultural merch.
+- [Feria de Cali 2026 Salsa Trip & Schedule Guide](https://cali2026.rumbatienda.com/): Hosted 8-night Feria de Cali 2026 immersion (December 24, 2026 to January 1, 2027) and sourced official Feria 2026 schedule tracker.
+- [Tumbao Swiss Dance Map](https://tumbao.ch/): Sister platform mapping salsa, bachata, and kizomba events across Switzerland.
+
+### Machine-Readable Endpoints
+- [Full Markdown Dossier (/llms-full.txt)](https://rumbaexperience.co/llms-full.txt): Generated automatically from the landing page; `/` also supports `Accept: text/markdown`.
+- [XML Sitemap](https://rumbaexperience.co/sitemap.xml)
+- [Rumba Events Sitemap](https://rumba.rumbaexperience.co/sitemap.xml)
+- [Shop Sitemap](https://tienda.rumbaexperience.co/sitemap.xml)
+- [Cali 2026 Sitemap](https://cali2026.rumbatienda.com/sitemap.xml)

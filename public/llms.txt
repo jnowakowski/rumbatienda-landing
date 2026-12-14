@@ -16,6 +16,7 @@
 - [Tumbao Swiss Dance Map](https://tumbao.ch/): Sister platform mapping salsa, bachata, and kizomba events across Switzerland.
 
 ## Machine-Readable Endpoints
+- [Full Markdown Dossier (/llms-full.txt)](https://rumbaexperience.co/llms-full.txt): Generated automatically from the landing page; `/` also supports `Accept: text/markdown`.
 - [XML Sitemap](https://rumbaexperience.co/sitemap.xml)
 - [Rumba Events Sitemap](https://rumba.rumbaexperience.co/sitemap.xml)
 - [Shop Sitemap](https://tienda.rumbaexperience.co/sitemap.xml)

@@ -26,6 +26,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Verify agent markdown and tests
+        run: |
+          node scripts/generate-agent-markdown.mjs --check
+          node --test scripts/agent-markdown.test.mjs scripts/switch-domain.test.mjs
+
       - id: deploy
         uses: cloudflare/wrangler-action@v3
         with:

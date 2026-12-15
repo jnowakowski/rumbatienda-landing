@@ -59,7 +59,7 @@ edits in `public/` merge without owner review.
 ## Analytics
 
 - GA4: `G-2K3BYEMTTQ` (Rumbatienda CO property, inline GTM snippet in index.html)
-- Matomo: retired 2026-09-29. The legacy site 4 snippet remains in `index.html`; do not migrate or restore the service.
+- Matomo: retired 2026-09-29 and removed from `public/index.html`; do not migrate or restore the service.
 - CF Web Analytics: `d95ee1d53b0548fabea5ee2442bb5f31`
 
 ## Content rules

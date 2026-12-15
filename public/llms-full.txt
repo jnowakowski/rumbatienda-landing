@@ -1,6 +1,6 @@
 # Rumba Experience (rumbaexperience.co) | Full Markdown Dossier
 
-> Rumba is a dance house from Medellín: events, trips and objects for people who follow the music.
+> Rumba is a dance house from Medellín: weekly salsa and bachata events across Colombia, curated Feria de Cali trips, and apparel for social dancers.
 
 - Canonical URL: https://rumbaexperience.co/
 - Primary overview: https://rumbaexperience.co/llms.txt
@@ -22,7 +22,7 @@ One energy, three doors. Start with the city, the trip or what you want to wear 
 
 ### 2. Eight days in Cali. (Feria de Cali 2026 Immersion)
 - Status: Cali
-- Description: A salsa immersion with the Feria, Cali-style classes, curated nights, local food and New Year’s Eve in San Antonio.
+- Description: A salsa immersion with the Feria, Cali-style classes, curated nights, local food and New Year's Eve in San Antonio.
 - Trip overview: https://cali2026.rumbatienda.com/
 - Official Feria de Cali 2026 schedule tracker: https://cali2026.rumbatienda.com/program/
 

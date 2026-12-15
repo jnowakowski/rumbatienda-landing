@@ -38,6 +38,32 @@ test("public/llms-full.txt matches public/index.html, has single H1, and contain
   assert.match(llmsFull, /tienda\.rumbaexperience\.co/);
 });
 
+test("public/index.html has English SSR defaults, valid JSON-LD, owned OG assets, no Matomo, and no banned chars", () => {
+  const indexHtml = fs.readFileSync(new URL("../public/index.html", import.meta.url), "utf8");
+  for (const ch of ["\u2014", "\u2013", "\u2197"]) {
+    assert.equal(indexHtml.includes(ch), false, `Unexpected banned character ${JSON.stringify(ch)} in public/index.html`);
+  }
+  assert.match(indexHtml, /<html lang="en">/);
+  assert.match(indexHtml, /<link rel="canonical" href="https:\/\/rumbaexperience\.co\/" \/>/);
+  assert.match(indexHtml, /property="og:image" content="https:\/\/rumbaexperience\.co\/images\/og-rumba\.jpg"/);
+  assert.equal(fs.existsSync(new URL("../public/images/og-rumba.jpg", import.meta.url)), true);
+  assert.equal(fs.existsSync(new URL("../public/images/rumba-logo.png", import.meta.url)), true);
+  assert.equal(/matomo/i.test(indexHtml), false);
+  assert.match(indexHtml, /availableLanguages\.includes\(language\) \? language : 'en'/);
+
+  const jsonLdMatch = indexHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  assert.ok(jsonLdMatch, "JSON-LD script missing");
+  const jsonLd = JSON.parse(jsonLdMatch[1]);
+  assert.equal(jsonLd["@context"], "https://schema.org");
+  const org = jsonLd["@graph"].find((node) => node["@type"] === "Organization");
+  const site = jsonLd["@graph"].find((node) => node["@type"] === "WebSite");
+  assert.ok(org, "Organization JSON-LD missing");
+  assert.ok(site, "WebSite JSON-LD missing");
+  assert.deepEqual(org.sameAs, ["https://www.instagram.com/rumbaexperience/"]);
+  assert.equal(org.logo, "https://rumbaexperience.co/images/rumba-logo.png");
+  assert.equal(org.image, "https://rumbaexperience.co/images/og-rumba.jpg");
+});
+
 test("middleware serves /llms-full.txt on Accept: text/markdown, falls back on error, and keeps HTML unpoisoned", async () => {
   const llmsFull = "# Rumba Experience\n";
   const env = {

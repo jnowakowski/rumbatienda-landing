@@ -21,7 +21,7 @@ Scope of this repo: the apex landing (`rumbaexperience.co`, formerly
 * `<link rel="canonical" href="https://rumbaexperience.co/" />` in the head.
 * `public/robots.txt` and `public/sitemap.xml` reference `rumbaexperience.co`
   with `lastmod` 2026-10-20 on the sole indexable URL.
-* Analytics (GA4, CF Web Analytics, Matomo) load only on production hosts
+* Analytics (GA4, CF Web Analytics) load only on production hosts
   listed in `public/index.html`. The guard keeps both legacy and new apex hosts:
   `rumbatienda.com`, `www.rumbatienda.com`, `rumbaexperience.co`,
   `www.rumbaexperience.co`. Previews, `*.pages.dev` and localhost send no hits.
